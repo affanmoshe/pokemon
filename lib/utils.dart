@@ -1,10 +1,7 @@
 import 'dart:convert';
-
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
-
 import 'models/pokemon_card.dart';
-// Impor model detail baru kita
 import 'models/pokemon_card_detail.dart';
 
 Future<List<PokemonCard>> fetchPokemonData() async {
@@ -48,3 +45,4 @@ PokemonCardDetail parsePokemonCardDetail(String responseBody) {
   final parsed = jsonDecode(responseBody) as Map<String, dynamic>;
   return PokemonCardDetail.fromJson(parsed);
 }
+

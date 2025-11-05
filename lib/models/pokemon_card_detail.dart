@@ -1,4 +1,3 @@
-// Ini adalah model baru Anda untuk API detail
 import 'pokemon_attack.dart';
 
 class PokemonCardDetail {
@@ -12,7 +11,6 @@ class PokemonCardDetail {
   final String? illustrator;
   final String? stage;
   final List<PokemonAttack> attacks;
-  // Anda bisa tambahkan 'weaknesses', 'resistances', dll di sini
 
   PokemonCardDetail({
     required this.id,
@@ -28,7 +26,6 @@ class PokemonCardDetail {
   });
 
   factory PokemonCardDetail.fromJson(Map<String, dynamic> json) {
-    // API Detail memiliki 'image' di root, tidak seperti API Set
     String imageBaseUrl = json['image'] ?? '';
     String highResImage = imageBaseUrl.isNotEmpty ? '$imageBaseUrl/high.png' : '';
 
